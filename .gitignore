@@ -1,0 +1,8 @@
+﻿# SO / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Build cache (si alguna vez generas estáticos)
+dist/
+build/

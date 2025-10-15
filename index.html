@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Veramaint</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Veramaint</h1>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h2>Mantenimiento fácil y centralizado</h2>
+        <p>Administra activos, OTs, técnicos, repuestos y KPIs en un solo lugar.</p>
+        <p class="actions">
+          <a class="btn" href="https://cmms.veramaint.com/ui">Ir al CMMS</a>
+        </p>
+      </section>
+
+      <section class="features">
+        <div class="card">
+          <h3>Órdenes de Trabajo</h3>
+          <p>Planifica, ejecuta y cierra OTs con evidencia y costos.</p>
+        </div>
+        <div class="card">
+          <h3>Activos</h3>
+          <p>Estructura jerárquica, criticidad y planes de mantenimiento.</p>
+        </div>
+        <div class="card">
+          <h3>KPIs</h3>
+          <p>Disponibilidad, MTBF, MTTR, backlog y más.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="y"></span> Veramaint</small>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
